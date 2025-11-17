@@ -1,0 +1,7 @@
+table{
+    width: 500px;
+    border: 1px solid gray
+}
+th, td{
+    border: 1px solid gray
+}
