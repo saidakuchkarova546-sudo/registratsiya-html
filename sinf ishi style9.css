@@ -1,0 +1,14 @@
+table{
+    width: 500px;
+    border: 1px solid gray;
+}
+th, td{
+    border: 1px solid gray;
+}
+th{
+    color: white;
+    background-color: rgb(51, 50, 50);
+}
+.rang td{
+    background-color: rgb(202, 193, 193);
+}
